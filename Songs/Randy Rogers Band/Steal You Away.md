@@ -14,71 +14,71 @@ Capo 1st fret.
 
 ```chords-guitar
 [Intro]
-G  C  D   x2
+D  G  A   x2
 
 [Verse 1]
-G                          C
+D                          G
 I could see you standing with him
-G                                    D
+D                                    A
 He ain't holdin' your hand like he should
-G                                  C
+D                                  G
 He ain't listenin' to a word you say
-G                                         D
+D                                         A
 He doesn't look at you the way I would
-C            G             D
+G            D             A
 I should steal you away
 
 [Verse 2]
-G
+D
 I've been wondering
-C
+G
 Are you looking at me
-G                                  D
+D                                  A
 Thinking how it might be, if you were mine
 
 [Pre-Chorus]
-C                    G
+G                    D
 Girl it drives me crazy
-C                   G
+G                   D
 He don't know what he's got
-C                     G                                 D
+G                     D                                 A
 I've been fightin' so hard not to cross the line
 
 [Chorus]
-C                  G
+G                  D
 I should steal you away,
-C                    G    D
+G                    D    A
 I should steal you away,
-C                          G                      D
+G                          D                      A
 In the middle of the night come take your heart,
-C                        G
+G                        D
 I should steal you away
 
 [Music Break]
-C  G  D  G
+G  D  A  D
 
 [Verse 3]
-                         C       G
+                         G       D
 I could see us walking out that door
-G                                     D
+D                                     A
 Not looking back as we roll down the road
-G                                          C
+D                                          G
 And I would show you what a man's supposed to be
-G                               D
+D                               A
 Take you anywhere you wanna go
 
 [Chorus]
-C                 G
+G                 D
 I should steal you away,
-C                  G       D
+G                  D       A
 I should steal you away,
-C                           G                        D
+G                           D                        A
 In the middle of the night come take your heart,
-C                 G
+G                 D
 I should steal you away,
-C                   G
+G                   D
 I should steal you away
 
 [Outro]
-G  D  A  Em  A  D  G  Em  C  G  D
+D  A  E  Bm  E  A  D  Bm  G  D  A
 ```
